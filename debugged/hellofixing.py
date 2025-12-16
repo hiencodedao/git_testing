@@ -1,1 +1,1 @@
-print("hello")
+print("i dont wanna print hello")
